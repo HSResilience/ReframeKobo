@@ -157,6 +157,21 @@
     text-align: center;
     margin-top: 40px;
   }
+  /* ---- 図解（スライドと同じ画面写真と番号） ---- */
+  .guide-fig{ margin: 18px 0 26px; padding: 0 0 0 16px; }
+  .shot{ position: relative; width: 100%; max-width: 380px; margin: 0 auto; }
+  .shot img{ display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border: 1px solid var(--rim); border-radius: 14px; box-shadow: 0 8px 20px rgba(26,21,18,0.08); }
+  .shot.plain img{ height: auto; }
+  .mk, .mk-n{ display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--dark); color: #F3E6C6; font-size: 15px; font-weight: 700; line-height: 1; }
+  .mk{ position: absolute; transform: translate(-50%,-50%); box-shadow: 0 3px 8px rgba(26,21,18,0.25); }
+  .legend{ list-style: none; padding: 0; margin: 16px 0 0; }
+  .legend li{ display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px; font-size: 15px; line-height: 1.7; }
+  .legend .mk-n{ flex: none; margin-top: 2px; }
+  .legend b{ font-size: 15.5px; }
+  .guide-fig figcaption{ font-size: 14px; color: var(--muted); margin-top: 8px; text-align: center; }
+  .c-steps{ display: grid; gap: 18px; }
+  .c-step p{ margin: 8px 0 0; font-size: 15px; font-weight: 700; text-align: center; }
+  .c-step .shot{ max-width: 340px; }
 </style>
 </head>
 <body>
@@ -183,23 +198,29 @@
   </table>
 
   <p>各ワーク画面の左上にある「← 選択画面へ戻る」で、いつでもホーム画面に戻れます。ホーム画面右上の「大きくする」ボタンで、アプリ全体の文字を一段階大きくできます。「あなたのセンサー」は、各法則が反応した回数を記録し、3回ごとにレベルアップします。</p>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:370/780"><img src="guide/home.jpg" alt="リフレーム工房のホーム画面" loading="lazy"><span class="mk" style="left:0.0%;top:26.9%">1</span><span class="mk" style="left:0.0%;top:34.4%">2</span><span class="mk" style="left:0.0%;top:44.0%">3</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>Googleでログイン ・ 合言葉</b><br>ログインして、本書の内容に関する質問（合言葉）に答えると、AIの提案とクラウド保存が使えます。ログインしなくても、AI以外の機能は使えます。</div></li><li><span class="mk-n">2</span><div><b>使い方ガイド ・ 大きくする</b><br>ガイドはいつでも開けます。「大きくする」で、アプリ全体の文字が一段階大きくなります。</div></li><li><span class="mk-n">3</span><div><b>A〜Fから、今の自分に合うものを</b><br>決まった順番はありません。各ワーク画面の「← 選択画面へ戻る」で、いつでもここに戻れます。</div></li></ol></figure>
+<figure class="guide-fig"><div class="shot plain"><img src="guide/sensor.jpg" alt="あなたのセンサー：4つの法則のレベルと作動回数" loading="lazy"></div><figcaption>ホーム画面の下の「あなたのセンサー」。法則ごとの作動回数とレベル、「現像した思考」の合計枚数が出ます。</figcaption></figure>
 
   <hr>
 
   <section>
     <span class="when-tag">こんな時に：頭の中がざわざわする時に</span>
     <h2>A. 思考反転ワーク</h2>
-    <p>今抱えている考えを、4つの法則(慎重さ／警戒心／現状不満／否定的な視点)のどれに当てはまるかClaudeが判定し、「あなたは〜なのではありません。〜が作動しています」という宣言カードを返します。</p>
+    <p>今抱えている考えを、4つの法則(慎重さ／警戒心／現状不満／否定的な視点)のどれに当てはまるかAIが判定し、「あなたは〜なのではありません。〜が作動しています」という宣言カードを返します。</p>
     <h3>使い方</h3>
     <ol>
       <li>今の考えを入力欄に書く(任意で「きっかけや背景」も追加できます)</li>
-      <li>「反転する」を押すと、Claudeが判定した宣言カードが表示されます</li>
+      <li>「反転する」を押すと、AIが判定した宣言カードが表示されます。AIの判定は、ログインして合言葉の確認が済むと使えます。ログインしていないときは、簡易版で判定します</li>
       <li>カード内の文章は「✎ 自分の言葉で書き換える」で編集可能。「ひとことメモ」欄も自由に使えます</li>
       <li>気に入ったら「＋ 自分ルールとして保存する」でDに保存できます</li>
     </ol>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:458/700"><img src="guide/a-input.jpg" alt="思考反転ワークの入力画面" loading="lazy"><span class="mk" style="left:0.0%;top:50.0%">1</span><span class="mk" style="left:0.0%;top:66.9%">2</span><span class="mk" style="left:52.8%;top:83.9%">3</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>頭に浮かんだ考えを、そのまま書く</b><br>きれいな文章でなくて大丈夫です。例「失敗するのではないかと、不安で眠れない」</div></li><li><span class="mk-n">2</span><div><b>きっかけや背景を添える（任意）</b><br>書いておくと、AIが状況に合わせて読み取ります。</div></li><li><span class="mk-n">3</span><div><b>「反転する」を押す</b><br>法則の判定・見えている面・次の一歩まで、宣言カードで返ってきます。AIの判定は、ログインして合言葉の確認が済むと使えます。ログインしていないときは、簡易版で判定します。</div></li></ol></figure>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:324/780"><img src="guide/a-result.jpg" alt="思考反転の結果カード（慎重さ）" loading="lazy"><span class="mk" style="left:0.0%;top:4.6%">1</span><span class="mk" style="left:0.0%;top:18.5%">2</span><span class="mk" style="left:0.0%;top:42.4%">3</span><span class="mk" style="left:0.0%;top:64.6%">4</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>作動した法則</b><br>カード番号と、判定された法則（例：慎重さ）。書いた考えも引用されます。</div></li><li><span class="mk-n">2</span><div><b>過去トラDBと一致</b><br>同じ法則の記録があると、以前の自分ルールを思い出させてくれます。</div></li><li><span class="mk-n">3</span><div><b>見えている面</b><br>その不安が、何を大切にしているサインなのか。</div></li><li><span class="mk-n">4</span><div><b>宣言文</b><br>「あなたは弱いのではありません。〜が作動しています」</div></li></ol></figure>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:490/700"><img src="guide/a-next.jpg" alt="書き換え・次の小さな一歩・ひとことメモの画面" loading="lazy"><span class="mk" style="left:0.0%;top:7.3%">1</span><span class="mk" style="left:0.0%;top:37.3%">2</span><span class="mk" style="left:0.0%;top:70.0%">3</span><span class="mk" style="left:0.0%;top:94.9%">4</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>✎ 自分の言葉で書き換える</b><br>AIの文章は、必ずしもぴったりとは限りません。書き換えること自体が、内面の変化につながります。</div></li><li><span class="mk-n">2</span><div><b>次の小さな一歩</b><br>今夜すぐにできる、具体的な行動がひとつ。</div></li><li><span class="mk-n">3</span><div><b>ひとことメモ（任意）</b><br>残しておきたい気持ちや、自分の言葉を自由に。</div></li><li><span class="mk-n">4</span><div><b>＋ 自分ルールとして保存する</b><br>開いたフォームに「過去の失敗」が自動で入ります。発生パターンを書いて保存すると、Dに残ります。</div></li></ol></figure>
     <p>カードには、AIが生成した文章は必ずしも当てはまるとは限らないこと、自分の言葉に書き換える作業自体が内面の変化につながることを添えています。</p>
     <h3>🌙 夜の反省会モード</h3>
     <p>夜間(22時〜5時)は自動でチェックが入ります。「感情」と「事実」を分けて書くことで、感情的な反省会にならないようにする書き方です。</p>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:487/640"><img src="guide/night.jpg" alt="夜の反省会モードの入力画面" loading="lazy"><span class="mk" style="left:0.0%;top:7.5%">1</span><span class="mk" style="left:0.0%;top:20.5%">2</span><span class="mk" style="left:0.0%;top:48.8%">3</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>チェックが入ると、入力欄が2つに</b><br>昼間でも、自分でチェックを入れて使えます。</div></li><li><span class="mk-n">2</span><div><b>感情 — 今、何を感じていますか</b><br>気持ちは、そのままの言葉で。</div></li><li><span class="mk-n">3</span><div><b>事実 — 実際に何があったか</b><br>時間・数字・出来事を、客観的に。例「19時の締め切りに10分遅れて資料を提出した」</div></li></ol></figure>
   </section>
 
   <section>
@@ -210,14 +231,17 @@
     <ol>
       <li>STEP1：愚痴や気が重いタスクをそのまま書く</li>
       <li>STEP2：獲得したい価値(愛・感情／成長／資産／貢献)を1つ選ぶ</li>
-      <li>STEP3：Claudeが1行の意図案を提案。その場で文章を編集し、「この内容で保存する」を押すと「今日の意図リスト」に残ります</li>
+      <li>STEP3：AIが1行の意図案を提案(ログインしていないときは、自分で書き換える欄が出ます)。その場で文章を編集し、「この内容で保存する」を押すと「今日の意図リスト」に残ります</li>
     </ol>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:447/780"><img src="guide/b-steps.jpg" alt="意図の再定義ワーク：STEP1とSTEP2の画面" loading="lazy"><span class="mk" style="left:0.0%;top:37.7%">1</span><span class="mk" style="left:0.0%;top:79.1%">2</span><span class="mk" style="left:47.4%;top:94.2%">3</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>STEP 1：愚痴をそのまま書く</b><br>例「他の人のミスによる失敗の後処理をさせられている」</div></li><li><span class="mk-n">2</span><div><b>STEP 2：獲得したい価値を1つ選ぶ</b><br>愛・感情／成長／資産／貢献。選んだものが金色になります（例は「資産」）。</div></li><li><span class="mk-n">3</span><div><b>AIが書き換える</b><br>「書き換えています…」のあと、1行の意図案が届きます。ログインしていないときは、自分で書き換える欄が出ます。</div></li></ol></figure>
     <h3>今日の意図リスト</h3>
     <ul>
       <li>チェックボックスで「今日やった」を記録できます</li>
       <li>保存した意図は、「✎ 編集」で文章・価値・メモを書き換えられ、「🗑 削除」で消せます。削除は確認が出て、元に戻せません</li>
       <li>気に入った意図は「🎴 自分への一言にする」で、ロゴ入りの白いカード画像を作成できます。「共有 / 保存する」ボタンでスマホの共有シートから画像として保存できます</li>
     </ul>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:347/780"><img src="guide/b-list.jpg" alt="再定義された意図と今日の意図リスト" loading="lazy"><span class="mk" style="left:0.0%;top:17.6%">1</span><span class="mk" style="left:0.0%;top:40.5%">2</span><span class="mk" style="left:0.0%;top:52.3%">3</span><span class="mk" style="left:0.0%;top:67.1%">4</span><span class="mk" style="left:0.0%;top:95.6%">5</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>再定義された意図</b><br>AIの提案。しっくりこなければ、その場で書き換えます。</div></li><li><span class="mk-n">2</span><div><b>ひとことメモ（任意）</b><br>例「この経験は今後も活用できる」</div></li><li><span class="mk-n">3</span><div><b>この内容で保存する</b><br>「今日の意図リスト」に追加されます。</div></li><li><span class="mk-n">4</span><div><b>今日の意図リスト</b><br>チェックで「今日やった」を記録。「7 / 8件 完了」と進み具合も見えます。</div></li><li><span class="mk-n">5</span><div><b>🎴 自分への一言にする ・ ✎ 編集 ・ 🗑 削除</b><br>削除は確認が出て、元に戻せません。</div></li></ol></figure>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:500/700"><img src="guide/b-card.jpg" alt="自分への一言カードと保存ボタン" loading="lazy"><span class="mk" style="left:0.0%;top:40.0%">1</span><span class="mk" style="left:0.0%;top:85.9%">2</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>ロゴ入りのカードが1枚に</b><br>意図の文章・選んだ価値・ひとことメモ・日付が入ります。</div></li><li><span class="mk-n">2</span><div><b>共有 / 保存する ・ 画像として保存</b><br>スマホに画像で残せます。うまく保存できない時は、カードを長押しして「画像を保存」。</div></li></ol></figure>
   </section>
 
   <section>
@@ -233,6 +257,7 @@
       <li>「はじめる」でタイマー付きのガイドが始まります。飛ばしたい時は「このアクションを飛ばす」で次へ進めます</li>
     </ol>
     <p>設定した内容(チェック・時間・順番)は自動で保存され、「設定のリセット」を押すまで維持されます。</p>
+<figure class="guide-fig c-steps"><div class="c-step"><div class="shot plain"><img src="guide/c-select.jpg" alt="活動を選んで時間を設定する画面" loading="lazy"></div><p>① チェックして、時間を決める</p></div><div class="c-step"><div class="shot plain"><img src="guide/c-order.jpg" alt="実行する順番を並べ替える画面" loading="lazy"></div><p>② ▲▼で順番を入れ替え、「はじめる」</p></div><div class="c-step"><div class="shot plain"><img src="guide/c-timer.jpg" alt="タイマー実行中の画面（アクション1/3）" loading="lazy"></div><p>③ タイマーに任せる。終わると自動で次へ</p></div></figure>
     <div class="note">強いつらさが続く場合、ページ下部によりそいホットライン(0120-279-338／24時間)など専門窓口の案内があります。アプリだけで抱え込まないでください。</div>
   </section>
 
@@ -249,6 +274,7 @@
     <p>一覧の上にある「期間（から／まで）」と「センサー」で、記録を絞り込めます。「フィルターを解除」で元に戻ります。</p>
     <h3>詳細と対策</h3>
     <p>各記録の「詳細」を押すと、登録日・次の小さな一歩・ひとことメモが確認できます。「対策」欄では、後から思いついた対策を追記でき、追加した日付も一緒に記録されます。</p>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:359/780"><img src="guide/d-db.jpg" alt="過去トラDBの記録の詳細" loading="lazy"><span class="mk" style="left:0.0%;top:21.5%">1</span><span class="mk" style="left:0.0%;top:42.7%">2</span><span class="mk" style="left:0.0%;top:54.5%">3</span><span class="mk" style="left:0.0%;top:64.6%">4</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>法則・過去の失敗・発生パターン・自分ルール</b><br>Aで保存した宣言文が、金色の「自分ルール」として残ります。</div></li><li><span class="mk-n">2</span><div><b>詳細：登録日と次の小さな一歩</b><br>ひとことメモも、ここで確認できます。</div></li><li><span class="mk-n">3</span><div><b>✎ 編集 ・ 🗑 削除</b><br>削除は元に戻せません。先にExcelに出力しておくと安心です。</div></li><li><span class="mk-n">4</span><div><b>対策 ・ 対策を追加する</b><br>あとから思いついた対策を、日付つきで追記できます。</div></li></ol></figure>
     <h3>書き換えと削除</h3>
     <p>「詳細」を開くと、「✎ 編集」で過去の失敗・発生パターン・自分ルール・次の小さな一歩・ひとことメモを書き換えられ、「🗑 削除」で記録ごと消せます。追加した対策も、1件ずつ編集・削除できます。削除は確認が出て、元に戻せません。残したい記録は、先に「Excelに出力する」で書き出しておくと安心です。登録日は変わらず、書き換えた日が小さく残ります。</p>
     <h3>Aとの連携</h3>
@@ -265,6 +291,7 @@
       <li>最新の日付が一番上に表示され、下にスクロールすると過去の記録を遡れます</li>
       <li>特定の日だけに絞り込む機能は今のところありません(すべての記録が日付順に並びます)</li>
     </ul>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:600/470"><img src="guide/e-mypage.jpg" alt="マイページ：日付ごとの記録" loading="lazy"><span class="mk" style="left:0.0%;top:7.2%">1</span><span class="mk" style="left:0.0%;top:47.7%">2</span><span class="mk" style="left:0.0%;top:80.2%">3</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>日付ごとにまとまる</b><br>新しい日付が一番上。下へスクロールすると、過去の記録をさかのぼれます。</div></li><li><span class="mk-n">2</span><div><b>保存した言葉を、大きな文字で</b><br>Bの「今日の意図」と、Aの宣言文（Dの過去トラ）が並びます。</div></li><li><span class="mk-n">3</span><div><b>価値・法則とひとことメモ</b><br>そのとき選んだ価値や法則、自分の言葉も一緒に振り返れます。</div></li></ol></figure>
   </section>
 
   <section>
@@ -278,8 +305,10 @@
       <li>棒の上の数字がその期間の合計回数です。どの色が多いかで、どの法則が強く作動していたかが分かります</li>
       <li>グラフの上に、「その期間のうち、何日、反転したか」と、今日(または昨日)までの<strong>連続日数</strong>(2日以上のとき)が出ます</li>
     </ul>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:417/700"><img src="guide/f-graph.jpg" alt="傾向グラフ：期間タブと反転回数の推移" loading="lazy"><span class="mk" style="left:0.0%;top:24.3%">1</span><span class="mk" style="left:0.0%;top:38.4%">2</span><span class="mk" style="left:0.0%;top:67.6%">3</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>期間を切り替える</b><br>7日間／4週間／12か月／全期間</div></li><li><span class="mk-n">2</span><div><b>回数と連続日数</b><br>何日反転したか、何日続いているか。</div></li><li><span class="mk-n">3</span><div><b>反転回数の推移</b><br>法則ごとに金色の濃淡で積み上げ。右端が今日です。</div></li></ol></figure>
     <h3>センサーが働きやすい曜日・時間帯（A）</h3>
     <p>記録が5件以上たまると、曜日別(月〜日)と、時間帯別(朝／昼／夜／深夜)の回数が棒グラフで出ます。いちばん多い曜日や時間帯は濃い色で示され、「センサーは『深夜』に、いちばん多く働いています」のようなコメントが付きます。同じ回数で並ぶときは、並んだものをすべて挙げます。記録が少ない間は、参考程度であることをお伝えします。</p>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:432/600"><img src="guide/f-when.jpg" alt="センサーが働きやすい曜日・時間帯のグラフ" loading="lazy"><span class="mk" style="left:0.0%;top:14.3%">4</span><span class="mk" style="left:0.0%;top:81.0%">5</span></div><ol class="legend"><li><span class="mk-n">4</span><div><b>センサーが働きやすい時</b><br>記録が5件以上で、曜日・時間帯のコメントが出ます。</div></li><li><span class="mk-n">5</span><div><b>曜日別・時間帯別</b><br>いちばん多いところが濃い色になります。</div></li></ol></figure>
     <h3>意図の再定義（B）の振り返り</h3>
     <ul>
       <li><strong>選んだ価値の推移</strong>：愛・感情／成長／資産／貢献のどれを選ぶことが多かったかを、同じ形の積み上げ棒グラフで表示します</li>
@@ -288,6 +317,7 @@
       <li><strong>価値ごとの「今日やった」</strong>：価値ごとに、チェック済みの数を「成長：1 / 2」の形で表示します</li>
       <li><strong>見直しのお知らせ</strong>：3日以上前の意図でまだチェックしていないものがあると、お知らせが出ます。「未チェックの意図を見直す」を押すと、Bの意図リストにその分だけが表示されます。「すべて表示にもどす」で元に戻ります。今の自分に合わなければ、書き換えや削除をしても大丈夫です</li>
     </ul>
+<figure class="guide-fig"><div class="shot" style="aspect-ratio:417/780"><img src="guide/f-b.jpg" alt="意図の再定義の振り返りグラフ" loading="lazy"><span class="mk" style="left:0.0%;top:11.2%">1</span><span class="mk" style="left:0.0%;top:22.3%">2</span><span class="mk" style="left:0.0%;top:54.2%">3</span><span class="mk" style="left:0.0%;top:89.4%">4</span></div><ol class="legend"><li><span class="mk-n">1</span><div><b>傾向のコメント</b><br>例「過去4週間は『資産』を最も多く選んでいます」。増えている価値があればお知らせします。</div></li><li><span class="mk-n">2</span><div><b>続けた日数・チェックの数</b><br>意図を書き換えた日数と、「今日やった」の数。</div></li><li><span class="mk-n">3</span><div><b>選んだ価値の推移</b><br>愛・感情／成長／資産／貢献を、積み上げ棒グラフで。</div></li><li><span class="mk-n">4</span><div><b>価値ごとの「今日やった」</b><br>「資産：2 / 3」のように、チェック済みの数を表示。</div></li></ol></figure>
     <div class="note">グラフに反映されるのは、日付が記録されるようになった後の反転・意図のみです。グラフの記録は、データの保存についての項目のとおり、ログインしていなければ、今使っているブラウザ・端末の中だけに保存されます。</div>
   </section>
 

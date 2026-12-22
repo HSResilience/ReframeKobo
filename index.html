@@ -1922,7 +1922,7 @@
   function aiFailText(e, fallback){
     if (e && e.code === 'login') return 'AIによる提案は、ログインして合言葉の確認が済むと使えます（ホーム画面の上の「Googleでログイン」から）。';
     if (e && e.code === 'quota') return '今日のAIの利用回数' + (e.limit ? '（' + e.limit + '回）' : '') + 'に達しました。明日また使えます。';
-    if (e && e.code === 'expired') return '購入者特典のAIの利用期間が終わりました。AIを使わない形で、引き続きご利用いただけます。';
+    if (e && e.code === 'expired') return 'AIのご利用期間が終わりました。AIを使わない形で、引き続きご利用いただけます。';
     if (e && e.code === 'trial_used') return 'お試しのAI' + (e.limit ? '（' + e.limit + '回）' : '') + 'を、すべて使いました。AIを使わない形で、引き続きご利用いただけます。';
     return fallback;
   }
@@ -4309,7 +4309,7 @@
     syncTimer = setTimeout(runSync, ms == null ? 1500 : ms);
   }
 
-  // AIの利用条件（購入者特典・お試し）を、メニューに表示する
+  // AIの利用条件（ご利用期間・お試し）を、メニューに表示する
   async function refreshPlan(){
     if (!acctPlan) return;
     acctPlan.textContent = '';
@@ -4318,8 +4318,8 @@
       const { data, error } = await sb.rpc('ai_status');
       if (error || !data) return;
       const fmt = iso => new Date(Date.parse(iso) - 1).toLocaleDateString('ja-JP', { timeZone: 'Asia/Tokyo', year: 'numeric', month: 'long', day: 'numeric' });
-      if (data.plan === 'promo') acctPlan.textContent = data.ends_at ? 'AIの購入者特典：' + fmt(data.ends_at) + 'まで' : '';
-      else if (data.plan === 'expired') acctPlan.textContent = 'AIの購入者特典は、終了しました';
+      if (data.plan === 'promo') acctPlan.textContent = data.ends_at ? 'AIのご利用期間：' + fmt(data.ends_at) + 'まで' : '';
+      else if (data.plan === 'expired') acctPlan.textContent = 'AIのご利用期間は、終了しました';
       else if (data.plan === 'trial') acctPlan.textContent = 'AIのお試し：あと' + Math.max(data.trial_total - data.trial_used, 0) + '回';
       else if (data.plan === 'trial_used') acctPlan.textContent = 'AIのお試しは、すべて使いました';
     } catch (e) { /* 表示できなくても続ける */ }
